@@ -1,152 +1,29 @@
+:root {
+    --bg-color: #0d1117; 
+    --text-main: #c9d1d9; 
+    --text-title: #ffffff;
+    --accent: #00f0ff; 
+    --card-bg: #161b22;
+    --border-color: #30363d;
+}
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Courier New', Courier, monospace; 
 }
-a{
-            text-decoration: none;
-            color: white;
-        }
-        :root {
-            --bg-color: #0d1117; 
-            --text-main: #c9d1d9; 
-            --text-title: #ffffff;
-            --accent: #00f0ff; 
-            --card-bg: #161b22;
-            --border-color: #30363d;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Cairo', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.8;
-            overflow-x: hidden;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        
-        .hero {
-            text-align: center;
-            padding: 80px 0;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            color: var(--text-title);
-            margin-bottom: 15px;
-            font-weight: 900;
-        }
-
-        .hero h1 span {
-            color: var(--accent);
-            text-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
-        }
-
-        .hero p {
-            font-size: 1.2rem;
-            color: var(--text-main);
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        .btn {
-            display: inline-block;
-            margin-top: 30px;
-            padding: 12px 30px;
-            background: transparent;
-            color: var(--accent);
-            border: 2px solid var(--accent);
-            border-radius: 8px;
-            font-weight: bold;
-            font-size: 1.1rem;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            font-family: 'Cairo', sans-serif;
-        }
-
-        .btn:hover {
-            background: var(--accent);
-            color: var(--bg-color);
-            box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
-        }
-
-        
-        .skills {
-            padding: 60px 0;
-        }
-
-        .section-title {
-            color: var(--text-title);
-            font-size: 2rem;
-            margin-bottom: 40px;
-            text-align: center;
-            position: relative;
-        }
-
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 60px;
-            height: 4px;
-            background: var(--accent);
-            margin: 10px auto 0;
-            border-radius: 2px;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            padding: 25px;
-            border-radius: 12px;
-            transition: transform 0.3s ease, border-color 0.3s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            border-color: var(--accent);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
-        }
-
-        .card h3 {
-            color: var(--text-title);
-            margin-bottom: 10px;
-            font-size: 1.3rem;
-        }
-
-      
-        footer {
-            text-align: center;
-            padding: 30px 0;
-            margin-top: 40px;
-            border-top: 1px solid var(--border-color);
-            font-size: 0.9rem;
-        }
 
 body {
-    background-color: #0b1016; 
-    color: #ffffff;
-    line-height: 1.6;
+    font-family: 'Cairo', 'Courier New', monospace;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
 
@@ -156,17 +33,17 @@ header {
     align-items: center;
     padding: 20px 30px;
     background-color: #121820;
-    border-bottom: 1px solid #1f2937;
+    border-bottom: 1px solid var(--border-color);
     position: relative;
+    direction: ltr; 
 }
 
 .logo {
-    color: #00e5ff; 
+    color: var(--accent); 
     font-size: 1.2rem;
     font-weight: bold;
     letter-spacing: 1px;
 }
-
 
 .hamburger {
     display: flex;
@@ -183,22 +60,14 @@ header {
 .hamburger span {
     width: 100%;
     height: 3px;
-    background-color: #00e5ff;
+    background-color: var(--accent);
     border-radius: 10px;
     transition: all 0.3s ease;
 }
 
-
-.hamburger.active span:nth-child(1) {
-    transform: translateY(9px) rotate(45deg);
-}
-.hamburger.active span:nth-child(2) {
-    opacity: 0;
-}
-.hamburger.active span:nth-child(3) {
-    transform: translateY(-9px) rotate(-45deg);
-}
-
+.hamburger.active span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
 
 .nav-menu {
     position: absolute;
@@ -210,12 +79,11 @@ header {
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.4s ease-in-out;
-    border-bottom: 1px solid #1f2937;
+    border-bottom: 1px solid var(--border-color);
+    z-index: 100;
 }
 
-.nav-menu.active {
-    max-height: 200px; /* يفتح القائمة */
-}
+.nav-menu.active { max-height: 200px; }
 
 .nav-menu ul {
     list-style: none;
@@ -223,27 +91,137 @@ header {
 }
 
 .nav-menu ul li a {
-    color: #ffffff;
-    text-decoration: none;
+    color: var(--text-title);
     display: block;
     padding: 10px;
     transition: color 0.3s;
 }
 
-.nav-menu ul li a:hover {
-    color: #00e5ff;
+.nav-menu ul li a:hover { color: var(--accent); }
+
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* --- قسم الترحيب (Hero) --- */
+.hero {
+    text-align: center;
+    padding: 60px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: var(--text-title);
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: var(--accent);
+    text-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: transparent;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    font-family: 'Cairo', sans-serif;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--accent);
+    color: var(--bg-color);
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+}
+
+/* --- العناوين --- */
+.section-title {
+    color: var(--text-title);
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-align: center;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--accent);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+
+.skills {
+    padding: 60px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.project-link {
+    display: block;
+    text-decoration: none;
+}
+
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    height: 100%;
+}
+
+.project-link:hover .card {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+    color: var(--text-title);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    text-align: right; 
 }
 
 
 main {
-    padding: 40px 20px;
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-.section-title {
-    margin-bottom: 30px;
-    font-size: 1.8rem;
+    padding: 60px 0;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .certificates-container {
@@ -253,8 +231,8 @@ main {
 }
 
 .cert-card {
-    background-color: #151d27;
-    border: 1px solid #2a3747;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 4px 6px rgba(0,0,0,0.3);
@@ -264,45 +242,65 @@ main {
     width: 100%;
     height: auto;
     display: block;
-    border-bottom: 1px solid #2a3747;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .cert-details {
     padding: 20px;
+    text-align: center;
 }
 
 .issuer {
-    color: #00e5ff;
-    font-size: 0.85rem;
+    color: var(--accent);
+    font-size: 0.9rem;
     font-weight: bold;
     letter-spacing: 1px;
     text-transform: uppercase;
 }
 
 .cert-details h2 {
-    font-size: 1.3rem;
+    font-size: 1.4rem;
     margin: 10px 0;
+    color: var(--text-title);
     font-family: Arial, sans-serif;
 }
 
 .meta-info {
-    color: #6b7280;
+    color: #8b949e;
     font-size: 0.9rem;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 .verify-link {
     display: inline-block;
-    color: #00e5ff;
+    color: var(--accent);
     text-decoration: none;
     font-size: 0.9rem;
-    border: 1px solid #00e5ff;
-    padding: 5px 10px;
+    border: 1px solid var(--accent);
+    padding: 8px 15px;
     border-radius: 4px;
     transition: all 0.3s;
 }
 
 .verify-link:hover {
-    background-color: #00e5ff;
-    color: #0b1016;
+    background-color: var(--accent);
+    color: var(--bg-color);
+}
+
+
+.contact-section {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.contact-section p {
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.9rem;
+    color: #8b949e;
 }
