@@ -49,8 +49,51 @@
                 <a href="https://github.com/SAMIQZ/malware-analysis-reports" target="_blank" class="project-link">
                     <div class="card">
                         <h3>🦠 Malware Analysis Portfolio (Static & Dynamic)</h3>
-                        <p>📅 2026</p>
-                        <p>· تحليل عينات حقيقية: WannaCry · Emotet · Agent Tesla في مختبر افتراضي معزول. · استخدام PEStudio و Procmon لفحص PE Headers والملفات المُسقطة وسلوك العمليات وأساليب مضادة التحليل. · كتابة تقارير منظمة مع IOCs وخرائط MITRE ATT&CK وملاحظات دفاعية (بدون مشاركة البرمجيات الخبيثة).</p>
+                        <p>📅 August 2026</p>
+                        <p># Cover6 First Watch – Odapeeka Investigation
+
+##  فعلت في هذا المشروع
+
+في هذا المشروع، أكملت تحقيق عملي كامل كـ **SOC Analyst** باستخدام مختبر **Cover6: First Watch** المجاني.
+
+قمت بالتحقيق في هجوم **Ransomware** وهمي استهدف جامعة خيالية اسمها **Odapeeka State University**.  
+استخدمت أداتين رئيسيتين:
+- **Splunk** → لتحليل الـ Logs
+- **Wireshark** → لتحليل حركة الشبكة (Network Traffic)
+
+### ملخص ما قمت به في كل يوم:
+
+- **Day 1 – Reconnaissance**  
+  حللت سجلات الدخول (Web Access Logs) وحددت عناوين الـ IP المشبوهة اللي كانت تقوم بعمليات مسح (Scanning).
+
+- **Day 2 – Web Enumeration**  
+  بحثت عن محاولات هجمات ويب مثل SQL Injection و Path Traversal، وكمان أدوات المسح مثل `curl` و `python-requests`.
+
+- **Day 3 – Initial Access**  
+  ركزت على البحث عن محاولات الدخول الناجحة وطلبات POST اللي ممكن تدل على نجاح المهاجم في الدخول.
+
+- **Day 4 – Command and Control (C2)**  
+  بحثت عن محاولات Command Injection واتصالات مشبوهة ممكن تكون خاصة بالتحكم عن بعد (C2).
+
+- **Day 5 – Internal Reconnaissance**  
+  تحققت من وجود محاولات للوصول لملفات حساسة داخل السيرفر مثل `/etc/passwd` ومعلومات الشبكة الداخلية.
+
+- **Day 6 – Exfiltration**  
+  حللت ملف PCAP واكتشفت عملية تسريب بيانات واضحة إلى IP خارجي على المنفذ 4445.  
+  البيانات المسربة كانت تحتوي على ملفات بحث حساسة (CUI) وبيانات دخول SSH واضحة.
+
+### الأدوات المستخدمة:
+- Splunk
+- Wireshark
+
+### المهارات التي تدربت عليها:
+- تحليل السجلات (Log Analysis)
+- تحليل الشبكات (Network Forensics)
+- توثيق الحوادث (Incident Documentation)
+- ربط النتائج بـ MITRE ATT&CK
+- التحقيق المبني على الأدلة
+
+هذا المشروع ساعدني أفهم طريقة عمل الـ SOC Analyst من أول اكتشاف للهجوم إلى مرحلة تسريب البيانات.</p>
                     </div>
                 </a>
 
@@ -59,6 +102,14 @@
                         <h3>📡 Wireless Network Security Web Application</h3>
                         <p>📅 May 2025 🎓 Graduation Project</p>
                         <p>· بناء تطبيق ويب بـ Django لكشف الهجمات اللاسلكية: ARP Spoofing · MAC Flooding · Brute-force · DoS. · تنفيذ مراقبة فورية، تتبع الأجهزة، وحدود كشف قابلة للتعديل باستخدام Python و Django. · التركيز على مبادئ أمن الشبكات العملية والبرمجة الآمنة في بيئة اختبار مضبوطة.</p>
+                    </div>
+                </a>
+
+                <a href="https://github.com/SAMIQZ/cover6-first-watch-odapeeka" target="_blank" class="project-link">
+                    <div class="card">
+                        <h3>🔍 Cover6 First Watch – Odapeeka Investigation</h3>
+                        <p>📅 Novamber 2026</p>
+                        <p>· إعداد بيئة Wazuh SIEM كاملة (Manager + Linux Agent) لمراقبة الأحداث الأمنية في الوقت الفعلي. · إنشاء واختبار كشف محاولات تسجيل الدخول الفاشلة، تصعيد الصلاحيات (su/sudo)، وتنبيهات FIM. · ربط التنبيهات بتقنيات MITRE ATT&CK (T1110.001, T1548.003). · توثيق Rule IDs، Queries، والنتائج. · ممارسة Alert Triage وتوثيق الاستجابة لبناء مهارات SOC.</p>
                     </div>
                 </a>
 
@@ -91,6 +142,18 @@
                         <h2>IBM Cybersecurity Analyst</h2>
                         <p class="meta-info">Oct 19, 2026 · ID: L9VK24WKUL2K</p>
                         <a href="https://coursera.org/verify/professional-cert/L9VK24WKUL2K" target="_blank" class="verify-link">Verify Certificate &rarr;</a>
+                    </div>
+                </div>
+
+                 <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="images/Cybersecurity-Operations.jpg" alt="Cybersecurity Operations Fundamentals">
+                    </div>
+                    <div class="cert-details">
+                        <span class="issuer">CISCO</span>
+                        <h2>Cybersecurity Operations Fundamentals</h2>
+                        <p class="meta-info">Sep 6, 2026 · ID: Z3E86SNHR2KE</p>
+                        <a href="https://coursera.org/verify/specialization/Z3E86SNHR2KE" target="_blank" class="verify-link">Verify Certificate &rarr;</a>
                     </div>
                 </div>
 
@@ -130,6 +193,18 @@
                     </div>
                 </div>
 
+                 <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="images/Python-for-Cybersecurity1.jpg" alt="Python for Cybersecurity cer">
+                    </div>
+                    <div class="cert-details">
+                        <span class="issuer">SYBER X FORTRESS ACADEMY</span>
+                        <h2>Cover6 First Watch</h2>
+                        <p class="meta-info">Nov 3, 2026 · ID: e73hmskaj5</p>
+                        <a href="https://academy.syberxfortress.com/verify?id=e73hmskaj5" target="_blank" class="verify-link">Verify Certificate &rarr;</a>
+                    </div>
+                </div>
+
                 <div class="cert-card">
                     <div class="cert-image">
                         <img src="images/Ethical-Hacking-Pearson.jpg" alt="Ethical Hacking - Pearson Cert Prep">
@@ -139,6 +214,30 @@
                         <h2>Ethical Hacking - Pearson Cert Prep</h2>
                         <p class="meta-info">Oct 25, 2026 · ID: I2XO3F0LE0PE</p>
                         <a href="https://coursera.org/verify/specialization/I2XO3F0LE0PE" target="_blank" class="verify-link">Verify Certificate &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="images/ISC2-Systems-Security.jpg" alt="ISC2 Systems Security Certified Practitioner (SSCP)">
+                    </div>
+                    <div class="cert-details">
+                        <span class="issuer">ISC2</span>
+                        <h2>ISC2 Systems Security Certified Practitioner (SSCP)</h2>
+                        <p class="meta-info">Sep 14, 2026 · ID: RCFMFMUSLN21</p>
+                        <a href="https://coursera.org/verify/specialization/RCFMFMUSLN21" target="_blank" class="verify-link">Verify Certificate &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="images/Cover6-First-Watch.jpg" alt="Cover6 First Watch">
+                    </div>
+                    <div class="cert-details">
+                        <span class="issuer">Cover6</span>
+                        <h2>Cover6 First Watch</h2>
+                        <p class="meta-info">Dec 1, 2026 · ID: C6S-FW-2026-0004</p>
+                        <a href="https://www.cover6solutions.com/verify" target="_blank" class="verify-link">Verify Certificate &rarr;</a>
                     </div>
                 </div>
 
