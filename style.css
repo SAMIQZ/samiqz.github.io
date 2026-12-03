@@ -106,7 +106,7 @@ header {
     padding: 40px 20px;
 }
 
-/* --- قسم الترحيب (Hero) --- */
+
 .hero {
     text-align: center;
     padding: 60px 0;
@@ -153,7 +153,7 @@ header {
     box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
 }
 
-/* --- العناوين --- */
+
 .section-title {
     color: var(--text-title);
     font-size: 2rem;
