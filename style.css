@@ -304,3 +304,37 @@ footer {
     font-size: 0.9rem;
     color: #8b949e;
 }
+
+
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+
+.btn-download {
+    background: transparent;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-download:hover {
+    background: var(--accent);
+    color: var(--bg-color);
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+}
+
+
+.btn-download::before {
+    content: "↓";
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
